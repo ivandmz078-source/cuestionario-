@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>¿Qué tanto me conoces? | Navidad</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="snow" aria-hidden="true"></div>
+
+  <main class="container">
+    <header>
+      <p class="eyebrow">UNA NAVIDAD PARA RECORDAR</p>
+      <h1>¿Qué tanto me conoces?</h1>
+      <p class="subtitle">100 preguntas. Tres opciones. ¿Cuánto sabes de mí?</p>
+    </header>
+
+    <section class="tree-section" aria-label="Árbol navideño">
+      <div class="star">★</div>
+      <div class="tree">
+        <div class="tree-layer layer-one"></div>
+        <div class="tree-layer layer-two"></div>
+        <div class="tree-layer layer-three"></div>
+        <div class="ornament red o1"></div>
+        <div class="ornament gold o2"></div>
+        <div class="ornament blue o3"></div>
+        <div class="ornament gold o4"></div>
+        <div class="ornament red o5"></div>
+        <div class="ornament blue o6"></div>
+        <div class="ornament gold o7"></div>
+        <div class="ornament red o8"></div>
+        <div class="trunk"></div>
+      </div>
+      <p class="tree-caption">El reto navideño</p>
+    </section>
+
+    <section id="welcome" class="panel">
+      <h2>Bienvenido al reto</h2>
+      <p>
+        Antes de comenzar, escribe tu nombre. Contesta las 100 preguntas
+        y demuestra qué tanto me conoces.
+      </p>
+
+      <label for="participantName">Tu nombre</label>
+      <input
+        type="text"
+        id="participantName"
+        maxlength="60"
+        placeholder="Escribe tu nombre..."
+        autocomplete="name"
+      >
+
+      <button id="startButton" class="main-button">Comenzar el reto</button>
+      <p class="small-note">Solo puedes enviar una participación por nombre.</p>
+    </section>
+
+    <section id="quiz" class="panel hidden">
+      <div class="quiz-top">
+        <span id="category">Categoría</span>
+        <span id="counter">Pregunta 1 de 100</span>
+      </div>
+
+      <div class="progress-track">
+        <div id="progressBar"></div>
+      </div>
+
+      <h2 id="questionText"></h2>
+      <div id="options" class="options"></div>
+
+      <p id="selectionWarning" class="warning"></p>
+
+      <div class="navigation">
+        <button id="previousButton" class="secondary-button">Anterior</button>
+        <button id="nextButton" class="main-button">Siguiente</button>
+        <button id="finishButton" class="main-button hidden">Finalizar</button>
+      </div>
+    </section>
+
+    <section id="finished" class="panel hidden">
+      <div class="finished-icon">★</div>
+      <h2>¡Reto terminado!</h2>
+      <p id="finishedMessage">
+        Tus respuestas fueron enviadas correctamente.
+      </p>
+      <p class="small-note">
+        Gracias por participar. ¡Feliz Navidad!
+      </p>
+    </section>
+
+    <footer>
+      <p>Hecho con espíritu navideño</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
